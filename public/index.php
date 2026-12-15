@@ -1,5 +1,7 @@
 <?php
-// public/index.php 
+
+use app\models\Categorie;
+
 require __DIR__ . '/../vendor/autoload.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -11,16 +13,19 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 
 function page($vue, $donnees): void
 {
-    Flight::render('partials/header', [], 'header');
+    // $pdo = Flight::db();
+    // $st = $pdo->query('SELECT * FROM categorie');
+    $liste =Categorie::liste_categories();
+    Flight::render('partials/header',['categories' => $liste], 'header');
     Flight::render('partials/footer', [], 'footer');
     Flight::render($vue, $donnees, 'contenu');
+
     Flight::render('layout', ['titre' => 'HexaShop']);
 }
 
-Flight::route('/', page('home', ['titre' => 'Accueil']));
+Flight::route('/', function () {
+    page('home', ['titre' => 'Accueil']);
+});
 
-// Flight::route('/', function () {
-//     Flight::render('home', ['titre' => 'Accueil']);
-// });
 
 Flight::start();

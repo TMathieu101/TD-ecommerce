@@ -14,8 +14,8 @@
 | Date du TD | 15 / 12 / 2026|
 | Dépôt Git (URL) | https://... |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Dernier commit rendu (hash) |etape 1 fini  |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/TMathieu101/TD-ecommerce |
 
 ### Membres du groupe
 
@@ -34,8 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Toni |Thony |Fait | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Toni |Thony |Fait | etape -0 initialisation |
+| 1 | Table `categorie`, menu issu de la base | Thony| Toni | Fait | etape 1 fini |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -162,7 +162,7 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 |oui | |
-| 1 | partiel | code php |
+| 1 | oui |  |
 | 2 | | |
 | 3 | | |
 | 4 | | |
